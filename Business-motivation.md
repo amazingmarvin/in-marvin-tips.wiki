@@ -31,30 +31,30 @@
 * **The best way to predict the future is to create it.** Your actions today will shape tomorrow.
 * **Growth takes time.** Don’t rush the process—trust that it’s all unfolding as it should.
 * **You don’t have to be perfect.** Just be consistent, and the results will follow.
-* **Success doesn’t require perfection, just persistence. ** Stay determined and keep working.
-* **You are capable of achieving your wildest dreams. **Trust yourself and your journey.
-* **Success is built on hard work, not luck. **Stay committed to your craft, and you will see results.
-* **Celebrate the small wins. **They add up to big achievements over time.
-* **Believe in your vision, even when others don’t. **Your belief is the first step to success.
-* **Perseverance beats talent. **Don’t stop, even when things get tough.
-* **Success isn’t about resources—it’s about resourcefulness. **Find ways to make things happen.
-* **Focus on progress, not perfection. **Every step you take gets you closer to your goal.
-* **Don’t focus on what could go wrong—focus on what will go right. **Keep a positive mindset.
-* **You are the one who gets to define what success looks like for you. **Don’t let others dictate it.
-* **If it’s hard, it means you’re doing it right. **The most rewarding experiences often come after challenges.
-* **Keep building, even when you don’t see immediate results. **Success is a long-term game.
-* **Stay consistent, even on the tough days. **Discipline is the key to long-term success.
-* **You’re building something worth fighting for. **Keep your eyes on the prize.
-* **Focus on what you can control. **Let go of the rest and use your energy wisely.
-* **You’re one decision away from a completely different life. **Take that step forward.
-* **Nothing worth having comes easy. **Embrace the struggle—it’s part of the process.
-* **Don’t wait for the perfect idea. **Start with what you have, and perfect it along the way.
-* **Every challenge you face today is making you stronger for tomorrow. **Keep going.
-* **Growth is uncomfortable, but so is staying stuck. **Push through the discomfort for greater rewards.
-* **Success is not about how much you know, but how much you’re willing to learn. **Keep growing.
+* **Success doesn’t require perfection, just persistence.** Stay determined and keep working.
+* **You are capable of achieving your wildest dreams.** Trust yourself and your journey.
+* **Success is built on hard work, not luck.** Stay committed to your craft, and you will see results.
+* **Celebrate the small wins.** They add up to big achievements over time.
+* **Believe in your vision, even when others don’t.** Your belief is the first step to success.
+* **Perseverance beats talent.** Don’t stop, even when things get tough.
+* **Success isn’t about resources—it’s about resourcefulness.** Find ways to make things happen.
+* **Focus on progress, not perfection.** Every step you take gets you closer to your goal.
+* **Don’t focus on what could go wrong—focus on what will go right.** Keep a positive mindset.
+* **You are the one who gets to define what success looks like for you.** Don’t let others dictate it.
+* **If it’s hard, it means you’re doing it right.** The most rewarding experiences often come after challenges.
+* **Keep building, even when you don’t see immediate results.** Success is a long-term game.
+* **Stay consistent, even on the tough days.** Discipline is the key to long-term success.
+* **You’re building something worth fighting for.** Keep your eyes on the prize.
+* **Focus on what you can control.** Let go of the rest and use your energy wisely.
+* **You’re one decision away from a completely different life.** Take that step forward.
+* **Nothing worth having comes easy.** Embrace the struggle—it’s part of the process.
+* **Don’t wait for the perfect idea.** Start with what you have, and perfect it along the way.
+* **Every challenge you face today is making you stronger for tomorrow.** Keep going.
+* **Growth is uncomfortable, but so is staying stuck.** Push through the discomfort for greater rewards.
+* **Success is not about how much you know, but how much you’re willing to learn.** Keep growing.
 * **Building a business takes courage, resilience, and patience.** You’ve got all three.
-* **Stay patient and persistent. **Your hard work will eventually pay off.
+* **Stay patient and persistent.** Your hard work will eventually pay off.
 * **Take the first step.** The next one will be easier.
-* **Don’t let fear hold you back from taking action. **Action creates clarity and momentum.
+* **Don’t let fear hold you back from taking action.** Action creates clarity and momentum.
 * **Your journey is unique.** Don’t compare your progress to others—it’s about your path.
-* **You can do hard things. **Keep going, and you’ll get closer to your goals every day.
+* **You can do hard things.** Keep going, and you’ll get closer to your goals every day.
