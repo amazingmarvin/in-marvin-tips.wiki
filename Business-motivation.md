@@ -1,37 +1,37 @@
 * **Every failure is a lesson in disguise.** Use each setback as a stepping stone to greater success.
-* **Your business will only grow if you do. **Keep learning, adapting, and evolving as a leader.
-* **Success is not an overnight achievement. **It's the result of consistent hard work, day in and day out.
-* **If it was easy, everyone would do it. **Embrace the challenges—they’re a sign you're on the right path.
-* **You’re building something meaningful. **Remember why you started when the going gets tough.
-* **Entrepreneurship is a marathon, not a sprint. **Stay in the race, pace yourself, and keep moving forward.
-* **Keep your eyes on the vision, not the obstacles. **The challenges are temporary, but your vision is lasting.
-* **When you feel like giving up, remember why you started. **Your purpose is your fuel.
-* **It’s okay to rest, but never quit. **Recharge and come back stronger, with a clearer mind.
-* **Don’t be afraid to fail. **Failing is often the best way to learn and grow.
-* **Your biggest competitor is your own fear. **Conquer it, and success will follow.
-* **If you're not failing, you're not growing. **Take risks and push your boundaries.
-* **Building a business is about resilience. **Keep going, even when it feels like no progress is being made.
-* **You’ve already come this far. **Don’t stop now—your breakthrough could be just around the corner.
-* **Every small step counts. **Consistent action leads to big results.
-* **You are your greatest asset. **Invest in yourself, your mindset, and your skills.
-* **Success is built on persistence, not perfection. **Aim for progress, not flawless execution.
-* **Don’t wait for the perfect moment. **Start now, and perfect it as you go.
-* **Trust the process. **Success doesn’t happen overnight—it’s the result of continuous effort.
-* **Your challenges today are shaping your success tomorrow. **Keep pushing forward.
-* **Keep focused on your "why." **When you’re clear about your mission, the obstacles feel smaller.
-* **If you’re not happy with where you are, take action to change it. **The power to create change is in your hands.
-* **Success is the sum of small efforts, repeated daily. **Every day is an opportunity to make progress.
-* **You can’t pour from an empty cup. **Take care of yourself to build a business that thrives.
-* **The road to success is filled with obstacles. **Embrace them—they’re part of your journey.
-* **Your business isn’t about making money—it’s about solving problems. **Focus on creating value for others.
-* **Great things never come from comfort zones. **Step out and embrace the uncertainty.
-* **Don’t measure success by others’ standards. **Define it on your own terms.
-* **Sometimes, the smallest step in the right direction ends up being the biggest step of your life. **Take it.
-* **The only limit to your success is your mindset. **Believe in your ability to create your reality.
-* **The best way to predict the future is to create it. **Your actions today will shape tomorrow.
-* **Growth takes time. **Don’t rush the process—trust that it’s all unfolding as it should.
-* **You don’t have to be perfect. **Just be consistent, and the results will follow.
-* **Success doesn’t require perfection, just persistence. **Stay determined and keep working.
+* **Your business will only grow if you do.** Keep learning, adapting, and evolving as a leader.
+* **Success is not an overnight achievement.** It's the result of consistent hard work, day in and day out.
+* **If it was easy, everyone would do it.** Embrace the challenges—they’re a sign you're on the right path.
+* **You’re building something meaningful.** Remember why you started when the going gets tough.
+* **Entrepreneurship is a marathon, not a sprint.** Stay in the race, pace yourself, and keep moving forward.
+* **Keep your eyes on the vision, not the obstacles.** The challenges are temporary, but your vision is lasting.
+* **When you feel like giving up, remember why you started.** Your purpose is your fuel.
+* **It’s okay to rest, but never quit.** Recharge and come back stronger, with a clearer mind.
+* **Don’t be afraid to fail.** Failing is often the best way to learn and grow.
+* **Your biggest competitor is your own fear.** Conquer it, and success will follow.
+* **If you're not failing, you're not growing.** Take risks and push your boundaries.
+* **Building a business is about resilience.** Keep going, even when it feels like no progress is being made.
+* **You’ve already come this far.** Don’t stop now—your breakthrough could be just around the corner.
+* **Every small step counts.** Consistent action leads to big results.
+* **You are your greatest asset.** Invest in yourself, your mindset, and your skills.
+* **Success is built on persistence, not perfection.** Aim for progress, not flawless execution.
+* **Don’t wait for the perfect moment.** Start now, and perfect it as you go.
+* **Trust the process.** Success doesn’t happen overnight—it’s the result of continuous effort.
+* **Your challenges today are shaping your success tomorrow.** Keep pushing forward.
+* **Keep focused on your "why."** When you’re clear about your mission, the obstacles feel smaller.
+* **If you’re not happy with where you are, take action to change it.** The power to create change is in your hands.
+* **Success is the sum of small efforts, repeated daily.** Every day is an opportunity to make progress.
+* **You can’t pour from an empty cup.** Take care of yourself to build a business that thrives.
+* **The road to success is filled with obstacles.** Embrace them—they’re part of your journey.
+* **Your business isn’t about making money—it’s about solving problems.** Focus on creating value for others.
+* **Great things never come from comfort zones.** Step out and embrace the uncertainty.
+* **Don’t measure success by others’ standards.** Define it on your own terms.
+* **Sometimes, the smallest step in the right direction ends up being the biggest step of your life.** Take it.
+* **The only limit to your success is your mindset.** Believe in your ability to create your reality.
+* **The best way to predict the future is to create it.** Your actions today will shape tomorrow.
+* **Growth takes time.** Don’t rush the process—trust that it’s all unfolding as it should.
+* **You don’t have to be perfect.** Just be consistent, and the results will follow.
+* **Success doesn’t require perfection, just persistence. ** Stay determined and keep working.
 * **You are capable of achieving your wildest dreams. **Trust yourself and your journey.
 * **Success is built on hard work, not luck. **Stay committed to your craft, and you will see results.
 * **Celebrate the small wins. **They add up to big achievements over time.
