@@ -1,4 +1,4 @@
-* **Every failure is a lesson in disguise. **Use each setback as a stepping stone to greater success.
+* **Every failure is a lesson in disguise.**Use each setback as a stepping stone to greater success.
 * **Your business will only grow if you do. **Keep learning, adapting, and evolving as a leader.
 * **Success is not an overnight achievement. **It's the result of consistent hard work, day in and day out.
 * **If it was easy, everyone would do it. **Embrace the challenges—they’re a sign you're on the right path.
