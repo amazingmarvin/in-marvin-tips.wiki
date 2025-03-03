@@ -71,37 +71,20 @@
 * Schedule time to recharge so you can feel refreshed and ready for the next week.
 * Today's task: Try a 10-minute visualization exercise.
 * Imagine yourself succeeding today to boost your motivation.
-* Today's task: Find 5 minutes to clean your bathroom sink.
-* A small cleaning task can create a sense of order and calm.
-* Today's task: Set a timer for 20 minutes and get as much done as you can.
-* Use time constraints to boost your focus and efficiency.
-* Today's task: Plan a healthy lunch for tomorrow.
-* Preparing ahead will set you up for a productive and healthy day.
-* Today's task: Organize your digital photos for 15 minutes.
-* Clean up your photo collection to free up storage and clear your mind.
-* Today's task: Take a 15-minute break to move your body.
-* Stretch or walk around to relieve tension and refocus.
-* Today's task: Tidy up your car or workspace for 15 minutes.
-* A clean space can enhance focus and clarity.
-* Today's task: Track your water intake for the day.
-* Hydration is key for optimal focus—keep track of it today.
-* Today's task: Find a relaxing activity for 20 minutes.
-* Take time to unwind with something calming, like drawing or knitting.
-* Today's task: Reflect on your long-term goals and take one small step toward them today.
-* Every step forward, no matter how small, adds up.
-* Today's task: Write down a quick morning affirmation to kickstart your day.
-* Use positive words to set your tone for success.
-* Today's task: Set a timer for 10 minutes to tidy up your email inbox.
-* Reduce clutter and distractions by cleaning up your inbox.
-* Today's task: Make a smoothie packed with fruits, vegetables, and protein.
-* Nourish your body with a nutrient-dense drink to fuel your focus.
-* Today's task: Revisit a project you’ve put on hold and spend 15 minutes on it.
-* Get back into the flow by taking small steps toward completion.
-* Today's task: Try a new type of tea to soothe your nerves.
-* Take a moment for yourself with a warm, calming beverage.
-* Today's task: Do 10 minutes of deep breathing exercises.
-* Relieve stress and focus your mind with mindful breathing.
-* Today's task: Spend 20 minutes planning your week.
-* Organize your upcoming tasks so you can approach the week with clarity.
-* Today's task: Take 10 minutes to reflect on what you’re grateful for today.
-* Cultivate a positive mindset that fuels your productivity.
+* **Today's task: Find 5 minutes to clean your bathroom sink.** A small cleaning task can create a sense of order and calm.
+* **Today's task: Set a timer for 20 minutes and get as much done as you can.** Use time constraints to boost your focus and efficiency.
+* **Today's task: Plan a healthy lunch for tomorrow.** Preparing ahead will set you up for a productive and healthy day.
+* **Today's task: Organize your digital photos for 15 minutes.** Clean up your photo collection to free up storage and clear your mind.
+* **Today's task: Take a 15-minute break to move your body.** Stretch or walk around to relieve tension and refocus.
+* **Today's task: Tidy up your car or workspace for 15 minutes.** A clean space can enhance focus and clarity.
+* **Today's task: Track your water intake for the day.** Hydration is key for optimal focus—keep track of it today.
+* **Today's task: Find a relaxing activity for 20 minutes.** Take time to unwind with something calming, like drawing or knitting.
+* **Today's task: Reflect on your long-term goals and take one small step toward them today.** Every step forward, no matter how small, adds up.
+* **Today's task: Write down a quick morning affirmation to kickstart your day.** Use positive words to set your tone for success.
+* **Today's task: Set a timer for 10 minutes to tidy up your email inbox.** Reduce clutter and distractions by cleaning up your inbox.
+* **Today's task: Make a smoothie packed with fruits, vegetables, and protein.** Nourish your body with a nutrient-dense drink to fuel your focus.
+* **Today's task: Revisit a project you’ve put on hold and spend 15 minutes on it.** Get back into the flow by taking small steps toward completion.
+* **Today's task: Try a new type of tea to soothe your nerves.** Take a moment for yourself with a warm, calming beverage.
+* **Today's task: Do 10 minutes of deep breathing exercises.** Relieve stress and focus your mind with mindful breathing.
+* **Today's task: Spend 20 minutes planning your week.** Organize your upcoming tasks so you can approach the week with clarity.
+* **Today's task: Take 10 minutes to reflect on what you’re grateful for today.** Cultivate a positive mindset that fuels your productivity.
