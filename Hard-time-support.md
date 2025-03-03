@@ -59,7 +59,7 @@
 * **Your journey doesn’t have to be perfect to be valuable.** And yours is so valuable...
 * **Today’s struggles do not define your tomorrow.** You are constantly growing, even in the hardest times.
 * **Your healing is a process.** Be patient with yourself.
-* ** Growth doesn’t happen overnight,** it’s a journey, not a destination.
+* **Growth doesn’t happen overnight,** it’s a journey, not a destination.
 * **Take the time to care for yourself,** even when it feels hard.
 * **You are allowed to take a step back.** Sometimes, rest is what will fuel your next big step forward.
 * **You don't have to be constantly moving** to be making progress.
