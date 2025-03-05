@@ -30,13 +30,11 @@
 
 14. **Enable the "Today is a Fresh Start" strategy.** This automatically clears your daily planning each morning, allowing you to intentionally decide what to focus on rather than carrying over an overwhelming list.
 
-15. **Try Super Focus Mode.** When needing deep concentration, enable this strategy to see only one task at a time, eliminating the distraction of your full to-do list.
+* **Try Super Focus Mode.** When needing deep concentration, enable this strategy to see only one task at a time, eliminating the distraction of your full to-do list. Press "F" to enter Focus Mode.
 
-## Task Management
+* **Use time estimates strategically.** Add estimated duration to tasks to better plan your day and prevent schedule overloading. Be realistic and add 20% buffer time.
 
-16. **Use time estimates strategically.** Add estimated duration to tasks to better plan your day and prevent schedule overloading. Be realistic and add 20% buffer time.
-
-17. **Create task dependencies.** Link related tasks so that completing one automatically reveals the next, keeping your daily list focused only on what's currently actionable.
+* **Create task dependencies.** Link related tasks so that completing one automatically reveals the next, keeping your daily list focused only on what's currently actionable.
 
 18. **Leverage nested projects.** For complex initiatives, create a parent project with child tasks and sub-projects to maintain clear hierarchy without feeling overwhelmed.
 
