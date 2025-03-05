@@ -16,13 +16,11 @@
 
 * **Leverage the Procrastination Wizard.** When stuck on a task, right-click it and select "Procrastination Wizard" to get personalized strategies based on why you're procrastinating.
 
-7. **Enable the Time Blocking strategy.** Assign specific time slots to your tasks in the Day Planner to create structure and improve time awareness. Start with just 2-3 blocks per day.
+* **Try the Time Blocking strategy.** Assign specific time slots to your tasks in the Day Planner to create structure and improve time awareness. Start with just 2-3 blocks per day.
 
-8. **Try the Eisenhower Matrix.** Enable this strategy to categorize tasks by importance and urgency, helping you prioritize what truly matters and identify time-wasters.
+* **Try the Eisenhower Matrix.** Enable this strategy to categorize tasks by importance and urgency, helping you prioritize what truly matters and identify time-wasters.
 
-9. **Use the Pomodoro Timer.** Built right into Marvin, it helps maintain focus for short bursts (typically 25 minutes) followed by breaks. Click the timer icon on any task to start.
-
-10. **Implement The Unschedule technique.** Schedule your breaks, leisure, and fixed commitments first, then work around them. This counterintuitive approach reduces pressure and improves creative work.
+* **Use the Pomodoro Timer.** Built right into Marvin, it helps maintain focus for short bursts (typically 25 minutes) followed by breaks. Add a shortcut button into your sidebar to start a session with one click.
 
 11. **Enable the Energy Levels strategy.** Tag tasks with high, medium, or low energy requirements, then match them to your natural energy fluctuations throughout the day.
 
