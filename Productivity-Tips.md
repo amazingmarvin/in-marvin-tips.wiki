@@ -8,28 +8,27 @@
 * **Follow the "Two-Minute Rule."** If something takes less than two minutes, do it immediately. Small tasks consume disproportionate mental energy when delayed.
 * **Implement a "Commitment Inventory."** List all current commitments and rate their importance on a 1-10 scale. Eliminate anything below a 7.
 * **Schedule buffer time between tasks.** Research shows 15-minute transitions reduce stress and increase effectiveness in the next activity by up to 40%.
-* Use "temptation bundling." Pair unpleasant tasks with something enjoyable. Example: Only listen to your favorite podcast while exercising.
-* Try timeboxing challenging tasks. Set an artificially short deadline. Parkinson's Law suggests work expands to fill available time, so constraint improves efficiency.
-* Implement the "Swiss cheese" approach for overwhelming tasks. Poke small "holes" in the task with 5-10 minute work intervals to overcome resistance.
-* Create a personalized productivity algorithm. Document your exact workflow for recurring tasks to eliminate decision fatigue.
-* Practice "structured procrastination." When avoiding a primary task, tackle important secondary tasks. This maintains momentum while managing resistance.
-* Use visual cues for ongoing projects. Research shows visible reminders increase completion rates by 40%. Leave physical indicators of unfinished work in your workspace.
-* Apply ultradian rhythms to your workday. Work in 90-minute focused blocks followed by 20-minute breaks to align with your body's natural energy cycles.
-* Track your "activation energy" for tasks. Note which tasks consistently require high willpower to start. Schedule these during your peak energy periods.
-* Implement "monotasking" for high-value work. Close all apps, notifications, and browser tabs unrelated to the single task at hand. Studies show this increases quality by 28%.
-* Use a "forcing function" for procrastinated tasks. Create an external constraint that makes non-completion painful, such as a public commitment or accountability partner.
-* Practice deliberate "unfocus" periods. Research shows that scheduled mind-wandering boosts creativity and subsequent focus. Take a 10-minute daydreaming break.
-* Try the "Pomodoro Diffuso" technique. Alternate 25 minutes of focused work with 5 minutes of active diffused thinking about the problem. This combines focus with creative insight.
-* Implement a "concentration circuit." Design a 30-second physical routine to perform before deep work. This creates a Pavlovian focus response over time.
-* Use "sound masking" for better concentration. Brown noise (deeper than white noise) has been shown to improve focus more effectively than silence for 78% of knowledge workers.
-* Practice the 20-20-20 rule for eye strain. Every 20 minutes, look at something 20 feet away for 20 seconds. This reduces digital fatigue and maintains focus stamina.
-* Try "attention anchoring" with a tangible object. Hold or touch a specific item only during focused work. The physical sensation becomes a concentration trigger.
-* Optimize your biological prime time. Track energy levels for two weeks to identify your peak cognitive hours. Schedule your most demanding work during these periods.
-* Use olfactory cues for different modes of work. Research shows specific scents can trigger different mental states. Try rosemary for focus, peppermint for alertness.
-* Implement a "focus soundtrack." Listen to the same instrumental music during deep work sessions. The brain will associate these sounds with concentration.
-* Try "blue light blocking" strategies later in the day. Studies show reducing blue light exposure after 6pm improves both sleep quality and next-day focus by 20-30%.
-* Use keyboard shortcuts exclusively for one day each week. This reduces mouse-related task-switching and builds efficiency through deliberate practice.
-
+* **Use "temptation bundling."** Pair unpleasant tasks with something enjoyable. Example: Only listen to your favorite podcast while exercising.
+* **Try timeboxing challenging tasks.** Set an artificially short deadline. Parkinson's Law suggests work expands to fill available time, so constraint improves efficiency.
+* **Implement the "Swiss cheese" approach for overwhelming tasks.** Poke small "holes" in the task with 5-10 minute work intervals to overcome resistance.
+* **Create a personalized productivity algorithm.** Document your exact workflow for recurring tasks to eliminate decision fatigue.
+* **Practice "structured procrastination."** When avoiding a primary task, tackle important secondary tasks. This maintains momentum while managing resistance.
+* **Use visual cues for ongoing projects.** Research shows visible reminders increase completion rates by 40%. Leave physical indicators of unfinished work in your workspace.
+* **Apply ultradian rhythms to your workday.** Work in 90-minute focused blocks followed by 20-minute breaks to align with your body's natural energy cycles.
+* **Track your "activation energy" for tasks.** Note which tasks consistently require high willpower to start. Schedule these during your peak energy periods.
+* **Implement "monotasking" for high-value work.** Close all apps, notifications, and browser tabs unrelated to the single task at hand. Studies show this increases quality by 28%.
+* **Use a "forcing function" for procrastinated tasks.** Create an external constraint that makes non-completion painful, such as a public commitment or accountability partner.
+* **Practice deliberate "unfocus" periods.** Research shows that scheduled mind-wandering boosts creativity and subsequent focus. Take a 10-minute daydreaming break.
+* **Try the "Pomodoro Diffuso" technique.** Alternate 25 minutes of focused work with 5 minutes of active diffused thinking about the problem. This combines focus with creative insight.
+* **Implement a "concentration circuit."** Design a 30-second physical routine to perform before deep work. This creates a Pavlovian focus response over time.
+* **Use "sound masking" for better concentration.** Brown noise (deeper than white noise) has been shown to improve focus more effectively than silence for 78% of knowledge workers.
+* **Practice the 20-20-20 rule for eye strain.** Every 20 minutes, look at something 20 feet away for 20 seconds. This reduces digital fatigue and maintains focus stamina.
+* **Try "attention anchoring" with a tangible object.** Hold or touch a specific item only during focused work. The physical sensation becomes a concentration trigger.
+* **Optimize your biological prime time.** Track energy levels for two weeks to identify your peak cognitive hours. Schedule your most demanding work during these periods.
+* **Use olfactory cues for different modes of work.** Research shows specific scents can trigger different mental states. Try rosemary for focus, peppermint for alertness.
+* **Implement a "focus soundtrack." ** Listen to the same instrumental music during deep work sessions. The brain will associate these sounds with concentration.
+* **Try "blue light blocking" strategies later in the day.** Studies show reducing blue light exposure after 6pm improves both sleep quality and next-day focus by 20-30%.
+* **Use keyboard shortcuts exclusively for one day each week.** This reduces mouse-related task-switching and builds efficiency through deliberate practice.
 * **Use "task-specific zones" in your workspace.** Designate different areas for different types of work. The environmental cues strengthen context-dependent memory.
 * **Practice the "MIT morning sunshine" technique.** Spend 10-15 minutes in morning sunlight before starting work. This resets circadian rhythms and improves alertness throughout the day.
 * **Try a "standing-sitting work cycle."** Research shows alternating 25 minutes standing with 25 minutes sitting optimizes both energy and focus compared to either position alone.
