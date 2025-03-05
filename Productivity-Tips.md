@@ -1,4 +1,5 @@
 * **Use the Pareto Principle (80/20 rule).** Identify which 20% of your efforts produce 80% of your results. Prioritize these high-impact activities.
+* **Implement The Unschedule technique.** Schedule your breaks, leisure, and fixed commitments first, then work around them. This counterintuitive approach reduces pressure and improves creative work.
 * **Try the Eisenhower Matrix.** Categorize tasks as urgent/important, important/not urgent, urgent/not important, or neither. Eliminate the last category entirely.
 * **Implement "time blocking" in your calendar.** Assign specific time blocks for different types of work. Defend these blocks like you would a meeting.
 * **Practice the "touch it once" principle.** When you open an email or document, take immediate action rather than returning to it later. This eliminates redundant processing.
