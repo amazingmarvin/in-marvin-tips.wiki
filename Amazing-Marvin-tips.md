@@ -42,7 +42,7 @@
 
 * **Use Time Tracking to track how long it takes you to do each task.** Enable this strategy to see how much time you actually spend on tasks versus your estimates, improving your planning accuracy over time.
 
-* **Use the "Break the Day Down" strategy. ** Divide your day into morning, afternoon, and evening zones with different types of tasks assigned to each for better context management.
+* **Use the "Break the Day Down" strategy.** Divide your day into morning, afternoon, and evening zones with different types of tasks assigned to each for better context management.
 
 * **Schedule buffer time between tasks when using the agenda stratgy.** Add 5-15 minute gaps between scheduled tasks to account for transitions and unexpected interruptions.
 
@@ -72,5 +72,5 @@
 
 * **Use the mobile app strategically.** Keep it focused on task capture and quick reference rather than complex planning, which works better on larger screens.
 
-*. **Set up email-to-task forwarding.** Use your personal Marvin email address to convert emails into tasks by simply forwarding them, maintaining inbox zero.
+* **Set up email-to-task forwarding.** Use your personal Marvin email address to convert emails into tasks by simply forwarding them, maintaining inbox zero.
 
