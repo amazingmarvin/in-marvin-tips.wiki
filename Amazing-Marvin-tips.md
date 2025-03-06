@@ -1,10 +1,8 @@
-* Press shift+spacebar to quickly jump to any project or category.
-* Press spacebar to quickly add a task or project
-* Use the # shortcut while you type out a task to assign a task/project to a parent (category or project).
-* Use the @ shortcut while you type out a task/project to add a label to the task/project. (Enable the labels feature if not working).
-* Turn on "Super Focus Mode" and press "F" to start working on a list task by task. This can be a focus game-changer.
-* Can't start on a task? Try the "Procrastination Wizard" feature and let Marvin walk you through getting started on the task.
-* Struggle to complete tasks or projects that don't have a deadline? Try the "Accountability Pledge" feature. 
+* **Press shift+spacebar** to quickly jump to any project or category.
+* **Press the spacebar key** to quickly add a task or project
+* **Use the # shortcut** while you type out a task to assign a task/project to a parent (category or project).
+* **Use the @ shortcut** while you type out a task/project to add a label to the task/project. (Enable the labels feature if not working).
+* **Struggle to complete tasks or projects that don't have a deadline?** Try the "Accountability Pledge" feature.
 
 * **Start with a minimal setup.** Enable only 3-5 strategies when first using Amazing Marvin to avoid feeling overwhelmed. Add more as you become comfortable.
 
@@ -22,69 +20,47 @@
 
 * **Use the Pomodoro Timer.** Built right into Marvin, it helps maintain focus for short bursts (typically 25 minutes) followed by breaks. Add a shortcut button into your sidebar to start a session with one click.
 
-11. **Enable the Energy Levels strategy.** Tag tasks with high, medium, or low energy requirements, then match them to your natural energy fluctuations throughout the day.
+* **Enable the Energy Levels workflow snippet.** Tag tasks with high, medium, or low energy requirements, then match them to your natural energy fluctuations throughout the day. (Find this in the Workflow templates under "snippets")
 
-12. **Try the "Eat That Frog" approach.** Mark your most challenging or important task with the frog icon and tackle it first thing in the morning before other demands compete for your energy.
+* **Try the "Eat That Frog" approach.** Mark tasks you dread with the frog icon. Try to "eat" frogs as soon as possible to prevent them weighing you down and even blocking you from doing other important tasks.
 
-13. **Use the Day Theming strategy.** Assign themes to different days of the week (e.g., "Meeting Monday," "Writing Wednesday") to batch similar tasks and reduce context switching.
-
-14. **Enable the "Today is a Fresh Start" strategy.** This automatically clears your daily planning each morning, allowing you to intentionally decide what to focus on rather than carrying over an overwhelming list.
+* **Try the Day Theming strategy.** Assign themes to different days of the week (e.g., "Meeting Monday," "Writing Wednesday") to batch similar tasks and reduce context switching.
 
 * **Try Super Focus Mode.** When needing deep concentration, enable this strategy to see only one task at a time, eliminating the distraction of your full to-do list. Press "F" to enter Focus Mode.
 
 * **Use time estimates strategically.** Add estimated duration to tasks to better plan your day and prevent schedule overloading. Be realistic and add 20% buffer time.
 
-* **Create task dependencies.** Link related tasks so that completing one automatically reveals the next, keeping your daily list focused only on what's currently actionable.
+* **Leverage nested projects.** For complex initiatives, create a parent project with child tasks and sub-projects to maintain clear hierarchy without feeling overwhelmed.
 
-18. **Leverage nested projects.** For complex initiatives, create a parent project with child tasks and sub-projects to maintain clear hierarchy without feeling overwhelmed.
+* **Enable the Backburner.** Use this for "someday/maybe" tasks that you don't want to forget but that shouldn't clutter your current Master List.
 
-19. **Enable the Backburner.** Use this for "someday/maybe" tasks that you don't want to forget but that shouldn't clutter your current projects or Master List.
+* **Use labels consistently.** Create context labels like @phone, @computer, @errands to quickly filter tasks based on where/how you can complete them.
 
-20. **Use custom labels consistently.** Create context labels like @phone, @computer, @errands to quickly filter tasks based on where/how you can complete them.
+* **Set up recurring tasks.** Use the powerful recurring options for regular responsibilities, choosing from interval-based, weekday-specific, or complex patterns.
 
-21. **Try the "Do First, Second, Third" strategy.** Explicitly order your top 3 daily priorities to maintain focus on what's most important rather than what's most urgent.
+* **Try the day planning strategy.** Schedule 5-10 minutes each morning to review your Master List and strategically choose tasks for your day rather than working reactively.
 
-22. **Set up recurring tasks for habits.** Use the powerful recurring options for regular responsibilities, choosing from interval-based, weekday-specific, or complex patterns.
+* **Use Time Tracking to track how long it takes you to do each task.** Enable this strategy to see how much time you actually spend on tasks versus your estimates, improving your planning accuracy over time.
 
-23. **Use Smart Lists to automatically filter tasks.** Create saved searches based on combinations of due dates, priorities, labels, and projects for quick access to relevant tasks.
+* **Use the "Break the Day Down" strategy. ** Divide your day into morning, afternoon, and evening zones with different types of tasks assigned to each for better context management.
 
-24. **Enable brief daily planning.** Schedule 5-10 minutes each morning to review your Master List and strategically choose tasks for your day rather than working reactively.
+* **Schedule buffer time between tasks when using the agenda stratgy.** Add 5-15 minute gaps between scheduled tasks to account for transitions and unexpected interruptions.
 
-25. **Manage email tasks efficiently.** Forward emails to your unique Marvin email address to automatically create tasks from messages that require action.
+* **Use the Calendar Sync strategically.** Connect your external calendars to see all your scheduled events for a day inside Marvin. This allows for more accurate task planning.
 
-## Time Management
+* **Reflect daly.** At day's end, quickly note what you actually accomplished versus what you planned, building awareness of productivity patterns.
 
-26. **Use the Daily Time Tracker.** Enable this strategy to see how much time you actually spend on tasks versus your estimates, improving your planning accuracy over time.
+* **Use "Morning Routines" for consistent days.** Create a separate morning routine task with subtasks to start each day with momentum and consistency.
 
-27. **Try Day Zones for context separation.** Divide your day into morning, afternoon, and evening zones with different types of tasks assigned to each for better context management.
+* **Enable the Habit Tracker.** Track daily habits alongside your tasks to build consistency with important behaviors that support your productivity system.
 
-28. **Schedule buffer time between tasks.** Add 5-15 minute gaps between scheduled tasks to account for transitions and unexpected interruptions.
+* **Try Timeboxing for endless tasks.** For tasks that could expand indefinitely (like research or email), assign a strict time limit to work within using the timeboxing feature (e.g. "Look into vacation destinations for 30m).
 
-29. **Enable Time Blocking with the Parking Lot.** This strategy combination allows you to easily reschedule tasks that don't get completed during their assigned block.
+* **Discover the power of Smart Lists.** Want to see any tasks you created more than 90 days ago? Or bundle every tasks in one place that involves emailing someone? The possibilities are endless.
 
-30. **Use the Calendar Sync strategically.** Connect your external calendars but consider making it one-way (import only) to keep your Marvin planning separate from appointment commitments.
+* **Group the tasks in your list** Thing of different ways you can group the tasks in a list to make them more manageable. (e.g. "Morning/Afternoon/Evening", "Priorities/Secondary tasks" etc.)
 
-31. **Try the Accomplishment Tracking strategy.** At day's end, quickly note what you actually accomplished versus what you planned, building awareness of productivity patterns.
-
-32. **Use "Morning Routines" for consistent days.** Create a separate morning routine project with sequential tasks to start each day with momentum and consistency.
-
-33. **Enable the Habit Tracker.** Track daily habits alongside your tasks to build consistency with important behaviors that support your productivity system.
-
-34. **Try Timeboxing for endless tasks.** For tasks that could expand indefinitely (like research or email), assign a strict time limit to work within using the timeboxing feature.
-
-35. **Use the "Hours Available" indicator.** Enable this feature to see how many working hours you have left in the day compared to your total task estimates for better planning.
-
-## Customization & Advanced Features
-
-36. **Create custom Smart Strategies.** Combine multiple Marvin features into your own strategy configurations that you can toggle on/off as a group.
-
-37. **Use the Daily Formatter.** Set up custom sections for your day view (like "Morning," "Admin Tasks," "Creative Work") to automatically organize tasks by category.
-
-38. **Enable the Rewards system.** Create personalized rewards for completing challenging tasks or meeting productivity goals to increase motivation and make work enjoyable.
-
-39. **Try the Mind Maps strategy.** Use this for brainstorming and project planning before converting your ideas directly into actionable tasks and projects.
-
-* **Learn keyboard shortcuts.** Click on the question mark and then "Shortcuts" to see the keyboard shortcuts.
+* **Learn keyboard shortcuts.** Click on the question mark and then "Shortcuts" to see Marvin's keyboard shortcuts.
 
 * **Create task templates with the "Saved Items" feature.** For frequently repeated task sequences, save them as templates to quickly add pre-configured task groups to any project.
 
