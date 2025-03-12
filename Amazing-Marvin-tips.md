@@ -3,7 +3,10 @@
 * **Use the # shortcut** while you type out a task to assign a task/project to a parent (category or project).
 * **Use the @ shortcut** while you type out a task/project to add a label to the task/project. (Enable the labels feature if not working).
 * **Struggle to complete tasks or projects that don't have a deadline?** Try the "Accountability Pledge" feature.
+* **Not sure which task to work on next?** Try the "Suggested Task" feature and let Marvin decide what makes the most sense.
+* **Have a hard time to decide what to do?** Try the "This or That" feature and only ever pick between two tasks in your list.
 
+* **A long to-do list is overwhelming you?** Try the "Truncated List" feature and only see a shortened version of it as you work.
 * **Start with a minimal setup.** Enable only 3-5 strategies when first using Amazing Marvin to avoid feeling overwhelmed. Add more as you become comfortable.
 
 * **Use the Master List as your capture tool.** Make it a habit to dump all tasks into your Master List before organizing them. This follows GTD methodology of capturing first, organizing later.
