@@ -61,7 +61,7 @@
 
 * **Discover the power of Smart Lists.** Want to see any tasks you created more than 90 days ago? Or bundle every tasks in one place that involves emailing someone? The possibilities are endless.
 
-* **Group the tasks in your list** Thing of different ways you can group the tasks in a list to make them more manageable. (e.g. "Morning/Afternoon/Evening", "Priorities/Secondary tasks" etc.)
+* **Group the tasks in your list** Think of different ways you can group the tasks in a list to make them more manageable. (e.g. "Morning/Afternoon/Evening", "Priorities/Secondary tasks" etc.)
 
 * **Learn keyboard shortcuts.** Click on the question mark and then "Shortcuts" to see Marvin's keyboard shortcuts.
 
