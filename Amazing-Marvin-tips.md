@@ -15,7 +15,7 @@
 
 * **Personalize your Marvin visually.** Take time to customize the theme, sidebar, font, and layout to make the app feel like your own productivity sanctuary. Visual comfort increases usage.
 
-* **Leverage the Procrastination Wizard.** When stuck on a task, right-click it and select "Procrastination Wizard" to get personalized strategies based on why you're procrastinating.
+* **Leverage the Procrastination Wizard.** When stuck on a task, right-click it and select "Help me start!" to get personalized strategies based on why you're procrastinating.
 
 * **Try the Time Blocking strategy.** Assign specific time slots to your tasks in the Day Planner to create structure and improve time awareness. Start with just 2-3 blocks per day.
 
