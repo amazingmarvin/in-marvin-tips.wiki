@@ -47,11 +47,11 @@
 
 * **Use the "Break the Day Down" strategy.** Divide your day into morning, afternoon, and evening zones with different types of tasks assigned to each for better context management.
 
-* **Schedule buffer time between tasks when using the agenda stratgy.** Add 5-15 minute gaps between scheduled tasks to account for transitions and unexpected interruptions.
+* **Schedule buffer time between tasks when using the agenda strategy.** Add 5-15 minute gaps between scheduled tasks to account for transitions and unexpected interruptions.
 
 * **Use the Calendar Sync strategically.** Connect your external calendars to see all your scheduled events for a day inside Marvin. This allows for more accurate task planning.
 
-* **Reflect daly.** At day's end, quickly note what you actually accomplished versus what you planned, building awareness of productivity patterns.
+* **Reflect daily.** At day's end, quickly note what you actually accomplished versus what you planned, building awareness of productivity patterns.
 
 * **Use "Morning Routines" for consistent days.** Create a separate morning routine task with subtasks to start each day with momentum and consistency.
 
